@@ -3,263 +3,259 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Homura System</title>
+<title>Homura System ★</title>
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;700;900&display=swap');
+
 :root {
-  --bg: #080a10;
-  --card: #111722;
-  --red: #e32636;
-  --blue: #168bff;
-  --white: #ffffff;
-  --muted: #aab3c2;
+    --pink: #ff36a6;
+    --green: #baff00;
+    --purple: #bd65ff;
+    --blue: #35eaff;
+    --black: #100b13;
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-  background: var(--bg);
-  color: var(--white);
-  font-family: Arial, sans-serif;
+    background-color: var(--black);
+    background-image:
+        radial-gradient(circle at 15% 20%, #ff36a633, transparent 25%),
+        radial-gradient(circle at 85% 50%, #baff0022, transparent 25%),
+        radial-gradient(circle at 50% 90%, #bd65ff22, transparent 30%);
+    color: white;
+    font-family: 'Nunito', sans-serif;
+    overflow-x: hidden;
 }
 
 header {
-  height: 75px;
-  padding: 0 8%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border-bottom: 1px solid #202938;
-  background: rgba(8,10,16,.95);
-  position: sticky;
-  top: 0;
-  z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    border-bottom: 2px dashed var(--pink);
+    background: #100b13dd;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(10px);
 }
 
 .logo {
-  font-size: 23px;
-  font-weight: bold;
-  letter-spacing: 2px;
-}
-
-.logo span {
-  color: var(--red);
-}
-
-nav {
-  display: flex;
-  gap: 22px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 25px;
+    color: var(--green);
+    text-shadow: 0 0 12px var(--green);
 }
 
 nav a {
-  color: var(--muted);
-  text-decoration: none;
-  font-size: 14px;
-  transition: .3s;
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: 900;
+    transition: .3s;
 }
 
 nav a:hover {
-  color: var(--blue);
+    color: var(--pink);
+    text-shadow: 0 0 10px var(--pink);
 }
 
 .hero {
-  min-height: 570px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 80px 20px;
-  background:
-    radial-gradient(ellipse at 20% 50%, #29101a 0%, transparent 45%),
-    radial-gradient(ellipse at 80% 50%, #10223d 0%, transparent 45%);
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    position: relative;
 }
 
-.hero-content {
-  max-width: 750px;
-  animation: aparecer 1.2s ease;
+.sticker {
+    position: absolute;
+    font-size: 55px;
+    animation: float 3s ease-in-out infinite;
 }
 
-.badge {
-  display: inline-block;
-  padding: 9px 18px;
-  border: 1px solid #34445b;
-  border-radius: 30px;
-  color: var(--blue);
-  font-size: 12px;
-  letter-spacing: 2px;
-  margin-bottom: 25px;
+.s1 { top: 15%; left: 10%; }
+.s2 { top: 25%; right: 12%; animation-delay: 1s; }
+.s3 { bottom: 15%; left: 17%; animation-delay: 2s; }
+.s4 { bottom: 18%; right: 15%; animation-delay: .5s; }
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(-8deg); }
+    50% { transform: translateY(-15px) rotate(8deg); }
 }
 
-.hero h1 {
-  font-size: clamp(42px, 8vw, 76px);
-  margin-bottom: 20px;
+.tag {
+    background: var(--pink);
+    color: white;
+    padding: 8px 20px;
+    border: 2px solid white;
+    border-radius: 30px;
+    font-weight: 900;
+    transform: rotate(-3deg);
+    box-shadow: 4px 4px 0 var(--green);
 }
 
-.hero h1 span {
-  color: var(--red);
+h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(48px, 10vw, 100px);
+    color: var(--pink);
+    text-shadow: 4px 4px 0 var(--green), 0 0 25px var(--pink);
+    margin: 25px 0 10px;
 }
 
 .hero p {
-  color: var(--muted);
-  line-height: 1.8;
-  font-size: 17px;
-  margin-bottom: 30px;
+    max-width: 600px;
+    font-size: 18px;
+    color: #eee;
+    line-height: 1.7;
 }
 
 .button {
-  display: inline-block;
-  padding: 14px 25px;
-  background: var(--red);
-  border-radius: 7px;
-  color: white;
-  text-decoration: none;
-  transition: .3s;
+    display: inline-block;
+    margin-top: 28px;
+    padding: 14px 30px;
+    background: var(--green);
+    color: #151515;
+    border: 3px solid white;
+    border-radius: 15px;
+    font-weight: 900;
+    text-decoration: none;
+    box-shadow: 5px 5px 0 var(--pink);
+    transition: .3s;
 }
 
 .button:hover {
-  background: var(--blue);
-  transform: translateY(-3px);
+    transform: translate(-3px, -3px);
+    box-shadow: 8px 8px 0 var(--pink);
 }
 
 section {
-  padding: 85px 8%;
-  text-align: center;
+    padding: 75px 8%;
 }
 
 .section-title {
-  font-size: 30px;
-  margin-bottom: 15px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 42px;
+    color: var(--green);
+    text-shadow: 3px 3px 0 var(--pink);
+    margin-bottom: 30px;
+    text-align: center;
 }
 
-.section-description {
-  color: var(--muted);
-  margin-bottom: 40px;
-  line-height: 1.7;
+.about-box {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    background: #1d1422;
+    border: 3px dashed var(--pink);
+    border-radius: 25px;
+    box-shadow: 8px 8px 0 var(--green);
+    text-align: center;
+    line-height: 1.8;
 }
 
 .cards {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
 }
 
 .card {
-  background: var(--card);
-  border: 1px solid #263144;
-  border-radius: 12px;
-  padding: 28px;
-  width: 260px;
-  transition: .3s;
-  text-align: left;
+    background: #1d1422;
+    padding: 28px;
+    border: 2px solid var(--pink);
+    border-radius: 22px;
+    transition: .3s;
+}
+
+.card:nth-child(even) {
+    border-color: var(--green);
 }
 
 .card:hover {
-  border-color: var(--blue);
-  transform: translateY(-5px);
+    transform: translateY(-8px) rotate(-1deg);
+    box-shadow: 0 0 20px #ff36a655;
 }
 
 .card h3 {
-  margin-bottom: 13px;
-  color: var(--white);
+    color: var(--pink);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.card:nth-child(even) h3 {
+    color: var(--green);
 }
 
 .card p {
-  color: var(--muted);
-  line-height: 1.7;
-  font-size: 14px;
+    color: #ddd;
+    line-height: 1.6;
 }
 
-.red {
-  color: var(--red);
-}
-
-.blue {
-  color: var(--blue);
-}
-
-.illustration {
-  max-width: 450px;
-  min-height: 220px;
-  margin: 30px auto;
-  border: 1px dashed #46546b;
-  border-radius: 15px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  color: var(--muted);
-  padding: 25px;
+.command {
+    background: #100b13;
+    border: 2px dashed var(--green);
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 900;
+    color: var(--pink);
+    margin-bottom: 12px;
 }
 
 .dashboard {
-  max-width: 600px;
-  margin: auto;
-  background: var(--card);
-  border: 1px solid #263144;
-  border-radius: 15px;
-  padding: 35px;
+    text-align: center;
+    background: linear-gradient(135deg, #ff36a622, #baff0022);
+    border: 3px dashed var(--green);
+    border-radius: 25px;
+    padding: 40px 20px;
 }
 
-.dashboard p {
-  color: var(--muted);
-  line-height: 1.8;
-  margin: 15px 0;
-}
-
-.status {
-  display: inline-block;
-  color: var(--blue);
-  border: 1px solid var(--blue);
-  padding: 7px 13px;
-  border-radius: 20px;
-  font-size: 12px;
+.dashboard h3 {
+    color: var(--pink);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 30px;
+    margin-bottom: 15px;
 }
 
 footer {
-  padding: 30px;
-  border-top: 1px solid #202938;
-  text-align: center;
-  color: var(--muted);
-  font-size: 13px;
+    text-align: center;
+    padding: 30px;
+    border-top: 2px dashed var(--pink);
+    color: #ccc;
 }
 
-@keyframes aparecer {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+footer span {
+    color: var(--green);
 }
 
 @media(max-width: 650px) {
-  header {
-    padding: 15px 5%;
-    height: auto;
-    flex-direction: column;
-    gap: 15px;
-  }
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
 
-  nav {
-    gap: 13px;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
+    nav a {
+        margin: 0 6px;
+        font-size: 13px;
+    }
 
-  nav a {
-    font-size: 12px;
-  }
-
-  section {
-    padding: 65px 6%;
-  }
+    .sticker {
+        font-size: 35px;
+    }
 }
 </style>
 </head>
@@ -267,137 +263,165 @@ footer {
 <body>
 
 <header>
-  <div class="logo">HOMURA <span>SYSTEM</span></div>
+    <div class="logo">★ HOMURA SYSTEM ★</div>
 
-  <nav>
-    <a href="#inicio">Início</a>
-    <a href="#sobre">Sobre</a>
-    <a href="#funcoes">Funções</a>
-    <a href="#comandos">Comandos</a>
-    <a href="#dashboard">Dashboard</a>
-  </nav>
+    <nav>
+        <a href="#inicio">Home</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#funcoes">Funções</a>
+        <a href="#comandos">Comandos</a>
+        <a href="#dashboard">Dashboard</a>
+    </nav>
 </header>
 
 <main>
 
 <section class="hero" id="inicio">
-  <div class="hero-content">
-    <div class="badge">✦ INTELLIGENCE SYSTEM ✦</div>
 
-    <h1>WELCOME TO <span>HOMURA</span></h1>
+    <div class="sticker s1">💗</div>
+    <div class="sticker s2">🦇</div>
+    <div class="sticker s3">⭐</div>
+    <div class="sticker s4">💚</div>
+
+    <div class="tag">✦ YOUR FAVORITE DISCORD BOT ✦</div>
+
+    <h1>HOMURA!</h1>
 
     <p>
-      Tecnologia, personalidade e inovação.
-      Uma experiência inteligente para transformar
-      a organização do seu servidor Discord.
+        Welcome to my world! ★
+        Uma experiência cheia de personalidade,
+        diversão e organização para o seu servidor Discord.
     </p>
 
-    <a href="#sobre" class="button">Explorar sistema</a>
-  </div>
+    <a href="#sobre" class="button">EXPLORE MY WORLD! ★</a>
+
 </section>
 
 <section id="sobre">
-  <h2 class="section-title">Conheça a <span class="red">Homura</span></h2>
 
-  <p class="section-description">
-    Uma inteligência artificial versátil, elegante e misteriosa.
-    Criada para tornar seu servidor mais organizado e divertido.
-  </p>
+    <h2 class="section-title">★ ABOUT HOMURA ★</h2>
 
-  <div class="illustration">
-    ✦ Espaço reservado para a ilustração oficial da Homura ✦
-  </div>
+    <div class="about-box">
+        <h2 style="color:#ff36a6;">HEY! I'M HOMURA! 💗</h2>
+
+        <p>
+            Sua companheira para deixar seu servidor
+            mais organizado, divertido e cheio de personalidade!
+
+            <br><br>
+
+            Aqui você encontra comandos, interação,
+            diversão e muitas surpresas.
+
+            <br><br>
+
+            ★ STAY CUTE, STAY CHAOTIC! ★
+        </p>
+
+        <div style="font-size:45px; margin-top:20px;">
+            🎀 💿 🦇 ⭐ 💚
+        </div>
+    </div>
+
 </section>
 
 <section id="funcoes">
-  <h2 class="section-title">O que a Homura oferece?</h2>
 
-  <p class="section-description">
-    Recursos desenvolvidos para facilitar sua comunidade.
-  </p>
+    <h2 class="section-title">★ MY FEATURES ★</h2>
 
-  <div class="cards">
-    <div class="card">
-      <h3 class="red">Organização</h3>
-      <p>Ferramentas para ajudar na administração do servidor.</p>
+    <div class="cards">
+
+        <div class="card">
+            <h3>🎀 Organização</h3>
+            <p>Ajude a manter seu servidor organizado e funcionando.</p>
+        </div>
+
+        <div class="card">
+            <h3>💗 Interação</h3>
+            <p>Jogos, quizzes, pontos e diversão para os membros.</p>
+        </div>
+
+        <div class="card">
+            <h3>🦇 Personalidade</h3>
+            <p>Mensagens, frases e recursos com a identidade da Homura.</p>
+        </div>
+
     </div>
 
-    <div class="card">
-      <h3 class="blue">Interação</h3>
-      <p>Comandos divertidos para aproximar os membros.</p>
-    </div>
-
-    <div class="card">
-      <h3 class="red">Personalidade</h3>
-      <p>Uma experiência com identidade própria e respostas especiais.</p>
-    </div>
-  </div>
 </section>
 
 <section id="comandos">
-  <h2 class="section-title">Comandos disponíveis</h2>
 
-  <p class="section-description">
-    Conheça algumas funcionalidades da Homura.
-  </p>
+    <h2 class="section-title">★ COMMANDS ★</h2>
 
-  <div class="cards">
-    <div class="card">
-      <h3>/ajuda</h3>
-      <p>Consulte os comandos do bot.</p>
+    <div class="cards">
+
+        <div class="card">
+            <div class="command">/ajuda</div>
+            <p>Veja os comandos disponíveis.</p>
+        </div>
+
+        <div class="card">
+            <div class="command">/perfil</div>
+            <p>Consulte seu perfil.</p>
+        </div>
+
+        <div class="card">
+            <div class="command">/ranking</div>
+            <p>Confira o ranking do servidor.</p>
+        </div>
+
+        <div class="card">
+            <div class="command">/quiz</div>
+            <p>Teste seus conhecimentos!</p>
+        </div>
+
+        <div class="card">
+            <div class="command">/frase</div>
+            <p>Receba uma frase especial.</p>
+        </div>
+
+        <div class="card">
+            <div class="command">/ausente</div>
+            <p>Avise quando estiver ausente.</p>
+        </div>
+
     </div>
 
-    <div class="card">
-      <h3>/perfil</h3>
-      <p>Visualize seu perfil.</p>
-    </div>
-
-    <div class="card">
-      <h3>/ranking</h3>
-      <p>Confira a classificação dos membros.</p>
-    </div>
-
-    <div class="card">
-      <h3>/quiz</h3>
-      <p>Teste seus conhecimentos de anime.</p>
-    </div>
-
-    <div class="card">
-      <h3>/frase</h3>
-      <p>Receba frases aleatórias.</p>
-    </div>
-
-    <div class="card">
-      <h3>/ausente</h3>
-      <p>Informe quando estiver ausente.</p>
-    </div>
-  </div>
 </section>
 
 <section id="dashboard">
-  <h2 class="section-title">Homura Dashboard</h2>
 
-  <div class="dashboard">
-    <span class="status">EM DESENVOLVIMENTO</span>
+    <h2 class="section-title">★ CONTROL CENTER ★</h2>
 
-    <p>
-      Um painel para administrar e personalizar
-      as funcionalidades da Homura.
-    </p>
+    <div class="dashboard">
 
-    <p>
-      Em breve: configurações de boas-vindas,
-      mensagens automáticas e muito mais.
-    </p>
-  </div>
+        <h3>HOMURA DASHBOARD 💚</h3>
+
+        <p>
+            Seu espaço para personalizar a experiência
+            da Homura no seu servidor!
+        </p>
+
+        <br>
+
+        <div class="tag">COMING SOON... ★</div>
+
+        <p style="margin-top:20px;">
+            Configurações de boas-vindas, mensagens automáticas
+            e muito mais estão nos nossos planos!
+        </p>
+
+    </div>
+
 </section>
 
 </main>
 
 <footer>
-  © 2026 Homura System — Desenvolvido com dedicação.
-  <br><br>
-  <span class="red">✦</span> Inteligência com personalidade.
+    ★ Made with <span>💗</span> by Homura System ★
+    <br>
+    <small>STAY SCENE FOREVER! 💚</small>
 </footer>
 
 </body>
