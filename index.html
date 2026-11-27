@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Homura System</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090909;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #292929;
+}
+
+.logo {
+  color: #e32636;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: radial-gradient(circle, #351014, #090909 70%);
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #ed2939;
+}
+
+.hero p {
+  color: #ccc;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.button {
+  display: inline-block;
+  background: #d92335;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 55px 20px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 25px;
+  color: #990000;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+}
+
+.card {
+  background: #171717;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 25px;
+  width: 260px;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #bbb;
+  line-height: 1.5;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #FFA500;
+  border-top: 1px solid #292929;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">HOMURA SYSTEM</div>
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#comandos">Comandos</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <h1>Conheça a <span>Homura</span></h1>
+  <p>Uma nova experiência para organizar e personalizar seu servidor Discord.</p>
+  <a href="#comandos" class="button">Conhecer comandos</a>
+</section>
+
+<section id="comandos">
+  <h2>Comandos da Homura</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>/ajuda</h3>
+      <p>Conheça os comandos disponíveis.</p>
+    </div>
+
+    <div class="card">
+      <h3>/perfil</h3>
+      <p>Veja seu perfil no servidor.</p>
+    </div>
+
+    <div class="card">
+      <h3>/ranking</h3>
+      <p>Confira a classificação dos membros.</p>
+    </div>
+
+    <div class="card">
+      <h3>/quiz</h3>
+      <p>Teste seus conhecimentos sobre animes.</p>
+    </div>
+
+    <div class="card">
+      <h3>/frase</h3>
+      <p>Receba frases aleatórias.</p>
+    </div>
+
+    <div class="card">
+      <h3>/ausente</h3>
+      <p>Avise quando estiver ausente.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Homura Dashboard</h2>
+  <div class="card" style="margin:auto;">
+    <h3>Painel de configuração</h3>
+    <p>Um espaço para personalizar sua experiência com a Homura.</p>
+    <p style="color:#ed2939; margin-top:15px;">EM DESENVOLVIMENTO</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  © 2026 Homura System — Todos os direitos reservados.
+</footer>
+
+</body>
+        </html>
